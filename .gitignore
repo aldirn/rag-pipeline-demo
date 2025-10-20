@@ -1,0 +1,20 @@
+.venv
+# Ignore environment variables
+.env
+
+# Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+
+# IDE & notebook junk
+.vscode/
+.ipynb_checkpoints/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
